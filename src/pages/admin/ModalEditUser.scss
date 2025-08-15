@@ -1,0 +1,44 @@
+.table-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Segoe UI", sans-serif;
+
+  th, td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  thead {
+    background: #f5f7fa;
+
+    th {
+      font-weight: 600;
+      color: #333;
+    }
+  }
+
+  tbody {
+    tr {
+      transition: background 0.3s ease;
+
+      &:hover {
+        background: #f1f9ff;
+      }
+    }
+
+    td {
+      color: #555;
+    }
+  }
+}

@@ -1,0 +1,124 @@
+.login-background {
+  background: linear-gradient(135deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  height: 100vh;
+
+  .login-container {
+    width: 400px;
+    height: 460px;
+    background-color: #fff;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin: auto;
+
+    .login-content {
+      padding: 20px;
+
+      .text-login {
+        text-align: center;
+        font-size: 24px;
+        font-weight: 600;
+        padding-top: 10px;
+      }
+
+      .login-input {
+        margin: 12px 0;
+
+        label {
+          font-size: 14px;
+          margin-bottom: 5px;
+          display: block;
+        }
+
+        input {
+          width: 100%;
+          padding: 8px 12px;
+          border: 1px solid #ccc;
+          border-radius: 6px;
+          outline: none;
+          font-size: 14px;
+
+          &:focus {
+            border-color: rgba(34, 193, 195, 1);
+          }
+        }
+
+        .custom-input-password {
+          position: relative;
+
+          i {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #888;
+          }
+        }
+      }
+
+      .btn-login {
+        width: 100%;
+        height: 40px;
+        border: none;
+        border-radius: 20px;
+        color: #fff;
+        font-size: 16px;
+        margin-top: 10px;
+        background: linear-gradient(135deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+        cursor: pointer;
+
+        &:hover {
+          opacity: 0.9;
+        }
+      }
+
+      .forgot-password {
+        font-size: 13px;
+        color: #333;
+        margin-top: 8px;
+        display: inline-block;
+        cursor: pointer;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+
+      .text-other-login {
+        font-size: 13px;
+        color: #666;
+      }
+
+      .social-login {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+
+        i {
+          font-size: 24px;
+          height: 45px;
+          width: 45px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 50%;
+          color: #fff;
+          margin: 0 8px;
+          cursor: pointer;
+
+          &.google {
+            background: #c73b3b;
+          }
+
+          &.facebook {
+            background: #2382cf;
+          }
+        }
+      }
+    }
+  }
+}

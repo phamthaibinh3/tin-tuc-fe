@@ -1,0 +1,74 @@
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+
+  a {
+    text-decoration: none; // bỏ gạch dưới
+    color: #fff;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #ffcc00; // đổi màu khi hover
+    }
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  &__section {
+    h3, h4 {
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+      color: #ffcc00;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #ddd;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 10px;
+        font-size: 0.95rem;
+      }
+    }
+  }
+
+  &__social {
+    a {
+      font-size: 1.3rem;
+      margin-right: 10px;
+    }
+  }
+
+  &__contact p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+  }
+
+  &__bottom {
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #aaa;
+  }
+}

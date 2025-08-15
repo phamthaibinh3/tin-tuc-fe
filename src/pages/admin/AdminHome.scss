@@ -1,0 +1,98 @@
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  .admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c3e50;
+    color: #fff;
+    padding: 12px 24px;
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .welcome {
+        font-size: 16px;
+      }
+
+      button {
+        background: #e74c3c;
+        border: none;
+        padding: 6px 12px;
+        color: #fff;
+        cursor: pointer;
+        border-radius: 4px;
+
+        &:hover {
+          background: #c0392b;
+        }
+      }
+    }
+  }
+
+  .admin-body {
+    display: flex;
+    flex: 1;
+
+    .admin-sidebar {
+      width: 250px;
+      background: #ecf0f1;
+      padding: 16px;
+
+      .warning {
+        color: red;
+        font-size: 14px;
+      }
+
+      .menu-group {
+        margin-bottom: 24px;
+
+        .group-title {
+          font-weight: bold;
+          margin-bottom: 8px;
+        }
+
+        ul {
+          list-style: none;
+          padding: 0;
+
+          li {
+            margin: 4px 0;
+
+            a {
+              color: #34495e;
+              text-decoration: none;
+
+              &:hover {
+                color: #2980b9;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .admin-content {
+      flex: 1;
+      padding: 24px;
+
+      h2 {
+        margin-bottom: 12px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+}
